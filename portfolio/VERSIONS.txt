@@ -1,0 +1,6 @@
+
+Node: 20.11.0 (LTS)
+npm: 10.x
+pnpm: 9.x (opcional)
+Python: 3.11.x
+Flask: 3.0.x

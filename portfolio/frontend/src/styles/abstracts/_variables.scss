@@ -1,0 +1,17 @@
+
+:root {
+  --color-bg: #0b0b0b;
+  --color-fg: #e9e9e9;
+  --color-muted: #9ca3af;
+  --color-primary: #4f46e5;
+  --radius: 16px;
+  --container: 1100px;
+  --font-sans: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+html[data-theme='light'] {
+  --color-bg: #ffffff;
+  --color-fg: #0b0b0b;
+  --color-muted: #4b5563;
+  --color-primary: #4f46e5;
+}

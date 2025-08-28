@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "name": "Web institucional",
+    "stack": [
+      "React",
+      "Vite",
+      "Sass"
+    ],
+    "tags": [
+      "landing",
+      "seo"
+    ],
+    "metrics": [
+      "CWV 95+",
+      "\u2191120% leads"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "E\u2011commerce",
+    "stack": [
+      "React",
+      "API"
+    ],
+    "tags": [
+      "shop",
+      "payments"
+    ],
+    "metrics": [
+      "\u219135% conversion",
+      "PWA"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Dashboard Admin",
+    "stack": [
+      "React",
+      "Charts"
+    ],
+    "tags": [
+      "internal"
+    ],
+    "metrics": [
+      "Realtime",
+      "RBAC"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Landing Growth",
+    "stack": [
+      "React",
+      "Vite"
+    ],
+    "tags": [
+      "ads"
+    ],
+    "metrics": [
+      "\u21913x CTR"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Portfolio Dev",
+    "stack": [
+      "React",
+      "Sass"
+    ],
+    "tags": [
+      "personal"
+    ],
+    "metrics": [
+      "SEO 100",
+      "LCP 1.2s"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Microservicio",
+    "stack": [
+      "Flask",
+      "Docker"
+    ],
+    "tags": [
+      "api"
+    ],
+    "metrics": [
+      "99.9% uptime"
+    ]
+  }
+]

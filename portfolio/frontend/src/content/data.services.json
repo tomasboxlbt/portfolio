@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name": "Landing Pro",
+    "summary": "Sitio de una p\u00e1gina optimizado para conversi\u00f3n",
+    "deliverables": [
+      "Dise\u00f1o UI",
+      "Desarrollo",
+      "SEO",
+      "Form de contacto"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "E\u2011commerce",
+    "summary": "Tienda online lista para vender",
+    "deliverables": [
+      "Cat\u00e1logo",
+      "Carrito",
+      "Checkout",
+      "M\u00e9tricas"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Web institucional",
+    "summary": "Sitio corporativo s\u00f3lido",
+    "deliverables": [
+      "P\u00e1ginas clave",
+      "CMS opcional",
+      "Analytics",
+      "A11y"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "MVP SaaS",
+    "summary": "Producto m\u00ednimo viable",
+    "deliverables": [
+      "Auth",
+      "Dashboard",
+      "Billing",
+      "Deploy"
+    ]
+  }
+]

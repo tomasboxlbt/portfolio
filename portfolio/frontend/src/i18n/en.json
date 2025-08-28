@@ -1,0 +1,29 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "heroClaim": "We build fast, accessible and measurable web products.",
+  "viewProjects": "View projects",
+  "requestQuote": "Request a quote",
+  "whatWeDo": "What we do",
+  "featuredProjects": "Featured projects",
+  "testimonials": "Testimonials",
+  "rights": "All rights reserved.",
+  "cta": "Let's talk",
+  "contactUs": "Contact us",
+  "name": "Name",
+  "email": "Email",
+  "message": "Message",
+  "send": "Send",
+  "sending": "Sending\u2026",
+  "msgSent": "Message sent! We'll get back to you soon.",
+  "msgError": "An error occurred. Try later or use mailto:",
+  "nameTooShort": "Name too short",
+  "invalidEmail": "Invalid email",
+  "msgTooShort": "Message too short",
+  "privacyNote": "We use your data only to reply. Not stored in development."
+}

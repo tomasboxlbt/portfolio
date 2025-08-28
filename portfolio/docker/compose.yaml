@@ -1,0 +1,15 @@
+
+services:
+  frontend:
+    build:
+      context: ..
+      dockerfile: docker/frontend.Dockerfile
+    ports: ["8080:80"]
+  backend:
+    build:
+      context: ..
+      dockerfile: docker/backend.Dockerfile
+    environment:
+      - ALLOWED_ORIGIN=http://localhost:8080
+      - SEND_EMAIL=False
+    ports: ["5000:5000"]

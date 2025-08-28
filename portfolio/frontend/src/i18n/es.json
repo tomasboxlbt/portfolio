@@ -1,0 +1,29 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "projects": "Proyectos",
+    "services": "Servicios",
+    "about": "Nosotros",
+    "contact": "Contacto"
+  },
+  "heroClaim": "Construimos productos web r\u00e1pidos, accesibles y medibles.",
+  "viewProjects": "Ver proyectos",
+  "requestQuote": "Solicitar presupuesto",
+  "whatWeDo": "Lo que hacemos",
+  "featuredProjects": "Proyectos destacados",
+  "testimonials": "Testimonios",
+  "rights": "Todos los derechos reservados.",
+  "cta": "Hablemos",
+  "contactUs": "Contacto",
+  "name": "Nombre",
+  "email": "Email",
+  "message": "Mensaje",
+  "send": "Enviar",
+  "sending": "Enviando\u2026",
+  "msgSent": "\u00a1Mensaje enviado! Te responderemos pronto.",
+  "msgError": "Hubo un error. Prob\u00e1 m\u00e1s tarde o usa mailto:",
+  "nameTooShort": "Nombre demasiado corto",
+  "invalidEmail": "Email inv\u00e1lido",
+  "msgTooShort": "Mensaje demasiado corto",
+  "privacyNote": "Usamos tus datos solo para responder tu consulta. No se almacenan en desarrollo."
+}

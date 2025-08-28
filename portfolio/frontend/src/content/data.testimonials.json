@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "author": "Ana P\u00e9rez",
+    "role": "CMO, Ficticia SA",
+    "quote": "Entregaron r\u00e1pido y con excelente performance."
+  },
+  {
+    "id": 2,
+    "author": "Luis G\u00f3mez",
+    "role": "CTO, Startup XYZ",
+    "quote": "C\u00f3digo limpio y f\u00e1cil de mantener."
+  },
+  {
+    "id": 3,
+    "author": "Mar\u00eda L\u00f3pez",
+    "role": "PM, Agencia 123",
+    "quote": "Gran comunicaci\u00f3n y foco en objetivos."
+  }
+]

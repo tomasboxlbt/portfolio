@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "year": "2021",
+    "client": "Acme",
+    "role": "Frontend Dev"
+  },
+  {
+    "id": 2,
+    "year": "2022",
+    "client": "Globex",
+    "role": "Full\u2011stack Dev"
+  },
+  {
+    "id": 3,
+    "year": "2023",
+    "client": "Initech",
+    "role": "Consultor"
+  },
+  {
+    "id": 4,
+    "year": "2024",
+    "client": "Umbrella",
+    "role": "Lead Dev"
+  },
+  {
+    "id": 5,
+    "year": "2025",
+    "client": "Wayne",
+    "role": "Arquitecto"
+  },
+  {
+    "id": 6,
+    "year": "2025",
+    "client": "Stark",
+    "role": "Tech Advisor"
+  }
+]
